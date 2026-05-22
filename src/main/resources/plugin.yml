@@ -1,0 +1,21 @@
+name: sPodarok
+version: ${project.version}
+main: su.saminolov.PodarokPlugin
+api-version: 1.16
+description: Летающие подарки с наградами и донатом Пегас
+authors: [Saminolov]
+website: https://t.me/SummerDEV
+
+commands:
+  podarok:
+    description: Управление подарками
+    usage: /podarok <set|tp|list|reload|progress|reset>
+    aliases: [gift, gifts, podarki]
+
+permissions:
+  podarok.admin:
+    description: Административные команды подарков
+    default: op
+  podarok.use:
+    description: Право собирать подарки
+    default: true
